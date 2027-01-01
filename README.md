@@ -19,6 +19,41 @@ CuriousPARC brings together the operational workflows that typically run across 
 
 This repository contains the operations dashboard and event-status UI used to model that workflow, together with the initial FastAPI and PostgreSQL backend foundation. The operational domain APIs and persisted event tables are being introduced incrementally from this foundation.
 
+## Platform screenshots
+
+These screenshots show representative views of the platform. They were captured in different demo states, so team counts and statuses may differ between images. Select an image to open it at full size, or [browse the screenshots included here](CuriosPARC%20Website%20Photos/).
+
+### Operations overview
+
+[![Operations dashboard showing team counts, evaluation progress, round status, and recent activity](CuriosPARC%20Website%20Photos/Screenshot%20%28735%29.png)](CuriosPARC%20Website%20Photos/Screenshot%20%28735%29.png)
+
+The dashboard brings registration, check-in, evaluation, room alerts, and recent activity together.
+
+### Team operations
+
+[![Searchable team directory with room assignments, member counts, judging panels, and evaluation statuses](CuriosPARC%20Website%20Photos/Screenshot%20%28744%29.png)](CuriosPARC%20Website%20Photos/Screenshot%20%28744%29.png)
+
+The team directory is the starting point for finding a team and checking its current status.
+
+| Register a team | Follow a team's progress |
+| --- | --- |
+| [![Team registration form with team, track, and leader fields](CuriosPARC%20Website%20Photos/Screenshot%20%28746%29.png)](CuriosPARC%20Website%20Photos/Screenshot%20%28746%29.png) | [![Team timeline showing registration, check-in, room assignment, and evaluation](CuriosPARC%20Website%20Photos/Screenshot%20%28745%29.png)](CuriosPARC%20Website%20Photos/Screenshot%20%28745%29.png) |
+| Add a team and its leader from the directory. | Open a team to see its operational timeline. |
+
+### Room coordination
+
+| Check room coverage | Assign room staff |
+| --- | --- |
+| [![Room coverage detail showing allocated teams, check-ins, and a missing coordinator](CuriosPARC%20Website%20Photos/Screenshot%20%28747%29.png)](CuriosPARC%20Website%20Photos/Screenshot%20%28747%29.png) | [![Room detail with volunteer and coordinator assignment controls](CuriosPARC%20Website%20Photos/Screenshot%20%28749%29.png)](CuriosPARC%20Website%20Photos/Screenshot%20%28749%29.png) |
+| Inspect team allocation, attendance, and coverage gaps by room. | Review and assign volunteers or coordinators. |
+
+### Judging and officials
+
+| Evaluation control | Officials directory |
+| --- | --- |
+| [![Evaluation board with round status, queue counts, and unscheduled teams](CuriosPARC%20Website%20Photos/Screenshot%20%28752%29.png)](CuriosPARC%20Website%20Photos/Screenshot%20%28752%29.png) | [![Officials directory showing coordinators, leads, and their assigned rooms](CuriosPARC%20Website%20Photos/Screenshot%20%28748%29.png)](CuriosPARC%20Website%20Photos/Screenshot%20%28748%29.png) |
+| Monitor round progress and teams waiting to be scheduled. | See coordinator ownership and room assignments. |
+
 ## Features
 
 The current application includes the core operational views expected for event management:
@@ -132,6 +167,7 @@ This project’s build has been validated with the repository’s current config
 │   ├── tests/
 │   ├── Dockerfile
 │   └── pyproject.toml
+├── CuriosPARC Website Photos/
 ├── docs/
 │   └── operations-contract.md
 ├── frontend/
@@ -162,6 +198,7 @@ This project’s build has been validated with the repository’s current config
 Key areas:
 
 - `backend/`: FastAPI service, database connectivity, and migration tooling
+- `CuriosPARC Website Photos/`: source screenshots used in the platform preview
 - `docs/operations-contract.md`: agreed workflow, permissions, privacy, and API conventions
 - `frontend/app/`: application shell and main dashboard screen
 - `frontend/components/`: reusable UI components and event operations panels
